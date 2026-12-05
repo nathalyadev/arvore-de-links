@@ -6,7 +6,7 @@
   position: relative;
   width: min(100%, var(--page-max));
   margin-inline: auto;
-  padding: var(--page-pad-y) var(--page-pad-x) 3rem;
+  /* padding: var(--page-pad-y) var(--page-pad-x) 3rem; */
   display: flex;
   flex-direction: column;
   gap: 2.5rem;
